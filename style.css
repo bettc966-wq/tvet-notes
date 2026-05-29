@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.5;
+}
+
+.main-header {
+    background: #002b49; /* CDACC Themed Navy Blue */
+    color: white;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+.main-header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+.container {
+    max-width: 1050px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+.search-box {
+    margin-bottom: 30px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 1rem;
+    border: 2px solid #ccd1d9;
+    border-radius: 30px;
+    outline: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.search-box input:focus {
+    border-color: #002b49;
+}
+
+.level-section {
+    margin-bottom: 35px;
+}
+
+.level-title {
+    font-size: 1.3rem;
+    color: #002b49;
+    border-bottom: 3px solid #002b49;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+}
+
+.notes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.note-card {
+    background: white;
+    padding: 22px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.06);
+    border-top: 4px solid #e67e22; /* Functional accent boundary */
+    display: flex;
+    flex-direction: column;
+}
+
+.unit-code {
+    font-size: 0.75rem;
+    color: #777;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.note-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+    color: #111;
+}
+
+.note-card p {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+/* Card Action Button Grid Grouping */
+.card-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.view-btn {
+    background: #002b49;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.85rem;
+    text-align: center;
+    transition: background 0.2s;
+}
+
+.view-btn:hover {
+    background: #113f63;
+}
+
+/* High Contrast PDF Download Action Button styling */
+.download-btn {
+    background: #e67e22; /* Warning/Action Orange */
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.85rem;
+    text-align: center;
+    transition: background 0.2s;
+}
+
+.download-btn:hover {
+    background: #d35400;
+}
+
+/* Modal Implementation Engine */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.6);
+    padding-top: 40px;
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 0 auto 50px auto;
+    padding: 30px;
+    border-radius: 8px;
+    width: 85%;
+    max-width: 750px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: #000;
+}
+
+.modal-notes h2 { color: #002b49; margin-bottom: 12px; font-size: 1.4rem; border-bottom: 2px solid #ddd; padding-bottom: 5px;}
+.modal-notes h4 { color: #e67e22; margin: 15px 0 5px 0; font-size: 1rem; text-transform: uppercase; }
+.modal-notes ul { margin-left: 20px; margin-bottom: 10px; font-size: 0.95rem; }
+.modal-notes p { font-size: 0.95rem; margin-bottom: 10px; color: #333; }
+
+/* Specific formatting adjustments for exported PDF layouts */
+.pdf-export-layout {
+    padding: 40px;
+    color: #111;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+.pdf-export-layout h2 { color: #002b49; border-bottom: 2px solid #002b49; padding-bottom: 8px; margin-bottom: 20px; font-size: 1.8rem; }
+.pdf-export-layout h4 { color: #e67e22; margin: 20px 0 8px 0; font-size: 1.1rem; text-transform: uppercase; }
+.pdf-export-layout ul { margin-left: 25px; margin-bottom: 15px; }
+.pdf-export-layout p { margin-bottom: 12px; font-size: 1rem; text-align: justify; }
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #aaa;
+    font-size: 0.8rem;
+    margin-top: 40px;
+}

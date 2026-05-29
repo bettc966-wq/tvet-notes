@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TVET CDACC Electrical Engineering Notes Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Embedded HTML-to-PDF Conversion Engine Library -->
+    <script src="https://cloudflare.com"></script>
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>TVET CDACC Portal</h1>
+        <p>Electrical Engineering & Installation Core Learning Guides</p>
+    </header>
+
+    <main class="container">
+        
+        <!-- Real-Time Search Filtering Bar -->
+        <div class="search-box">
+            <input type="text" id="searchBar" placeholder="🔍 Search units, codes, or specific topics..." onkeyup="filterNotes()">
+        </div>
+
+        <!-- ================= LEVEL 4 ARTISAN ================= -->
+        <section class="level-section">
+            <h2 class="level-title">Level 4: Electrical Installation (Artisan)</h2>
+            <div class="notes-grid">
+                
+                <div class="note-card">
+                    <span class="unit-code">Unit Code: 071325103A</span>
+                    <h3>Install Conduit System</h3>
+                    <p>Bending, cutting, and threading PVC/metal conduits. Structural routing requirements.</p>
+                    <div class="card-actions">
+                        <button class="view-btn" onclick="openModal('l4-conduit')">Read Online</button>
+                        <button class="download-btn" onclick="downloadPDF('l4-conduit')">📥 Download PDF</button>
+                    </div>
+                </div>
+
+                <div class="note-card">
+                    <span class="unit-code">Unit Code: 071325101A</span>
+                    <h3>PVC Sheathed Cable System</h3>
+                    <p>Surface wiring layouts, saddle clip spacing standards, and termination techniques.</p>
+                    <div class="card-actions">
+                        <button class="view-btn" onclick="openModal('l4-pvc')">Read Online</button>
+                        <button class="download-btn" onclick="downloadPDF('l4-pvc')">📥 Download PDF</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= LEVEL 5 CRAFT ================= -->
+        <section class="level-section">
+            <h2 class="level-title">Level 5: Electrical Operator (Craft Certificate)</h2>
+            <div class="notes-grid">
+                
+                <div class="note-card">
+                    <span class="unit-code">Unit Code: 071305T4EIN</span>
+                    <h3>Testing of Electrical Installation</h3>
+                    <p>Insulation resistance test using a Megger meter and loop impedance validations.</p>
+                    <div class="card-actions">
+                        <button class="view-btn" onclick="openModal('l5-testing')">Read Online</button>
+                        <button class="download-btn" onclick="downloadPDF('l5-testing')">📥 Download PDF</button>
+                    </div>
+                </div>
+
+                <div class="note-card">
+                    <span class="unit-code">Unit Code: 071305T4EOP</span>
+                    <h3>Electrical System Maintenance</h3>
+                    <p>Industrial troubleshooting workflows, safe isolation locks, and fault tracing sequences.</p>
+                    <div class="card-actions">
+                        <button class="view-btn" onclick="openModal('l5-maintenance')">Read Online</button>
+                        <button class="download-btn" onclick="downloadPDF('l5-maintenance')">📥 Download PDF</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= LEVEL 6 DIPLOMA ================= -->
+        <section class="level-section">
+            <h2 class="level-title">Level 6: Electrical Technology (Diploma)</h2>
+            <div class="notes-grid">
+                
+                <div class="note-card">
+                    <span class="unit-code">Unit Code: EE-L6-AUTOMATION</span>
+                    <h3>Automate Electrical Systems</h3>
+                    <p>Programmable Logic Controller (PLC) design, ladder logic structures, and conveyor setups.</p>
+                    <div class="card-actions">
+                        <button class="view-btn" onclick="openModal('l6-automation')">Read Online</button>
+                        <button class="download-btn" onclick="downloadPDF('l6-automation')">📥 Download PDF</button>
+                    </div>
+                </div>
+
+                <div class="note-card">
+                    <span class="unit-code">Unit Code: EE-L6-POWER</span>
+                    <h3>Power Generation & Transmission</h3>
+                    <p>Industrial Power Factor calculations, active power balances, and line configuration designs.</p>
+                    <div class="card-actions">
+                        <button class="view-btn" onclick="openModal('l6-power')">Read Online</button>
+                        <button class="download-btn" onclick="downloadPDF('l6-power')">📥 Download PDF</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Contextual Modal Setup -->
+    <div id="notesModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Hidden Temporary PDF Rendering Vault -->
+    <div id="pdfHideout" style="position: absolute; left: -9999px; top: -9999px;"></div>
+
+    <footer>
+        <p>&copy; 2026 TVET Electrical Engineering Notes Hub. Designed for CBET Trainees.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
